@@ -1,5 +1,6 @@
 import React from "react";
 import Logo from "../../../assets/logo.png";
+import { NavLink } from "react-router";
 const Navbar = () => {
   return (
     <div className="container mx-auto">
@@ -45,18 +46,38 @@ const Navbar = () => {
           </div>
         </div>
         <div className="navbar-center hidden lg:flex font-semibold">
-          <ul className="menu menu-horizontal px-1">
+          <ul className="flex gap-8 px-1">
             <li>
-              <a>Home</a>
+              <NavLink
+                className={({ isActive }) => (isActive ? "border-b-2 p-1" : "")}
+                to="/"
+              >
+                Home
+              </NavLink>
             </li>
             <li>
-              <a>My-Bookings</a>
+              <NavLink
+                className={({ isActive }) => (isActive ? "border-b-2 p-1" : "")}
+                to="/bookings"
+              >
+                My-Bookings
+              </NavLink>
             </li>
             <li>
-              <a>Blogs</a>
+              <NavLink
+                className={({ isActive }) => (isActive ? "border-b-2 p-1" : "")}
+                to="/blogs"
+              >
+                Blogs
+              </NavLink>
             </li>
             <li>
-              <a>Contact Us</a>
+              <NavLink
+                className={({ isActive }) => (isActive ? "border-b-2 p-1" : "")}
+                to="/contact"
+              >
+                Contact Us
+              </NavLink>
             </li>
           </ul>
         </div>
