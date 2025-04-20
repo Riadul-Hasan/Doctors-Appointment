@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "status": "Available",
+    "image": "https://i.ibb.co/RpsxWhFc/doctor1.jpg",
+    "name": "Dr. Ayesha Khan",
+    "education": "MBBS, MD (Internal Medicine)",
+    "speciality": "Cardiologist",
+    "experience": "10 years",
+    "registrationNumber": "DL-2020-45678"
+  },
+  {
+    "id": 2,
+    "status": "Available",
+    "image": "https://i.ibb.co/LXnBtGR5/doctor2.jpg",
+    "name": "Dr. Raj Malhotra",
+    "education": "MBBS, MS (Orthopedics)",
+    "speciality": "Orthopedic Surgeon",
+    "experience": "12 years",
+    "registrationNumber": "MH-2015-23456"
+  },
+  {
+    "id": 3,
+    "status": "Available",
+    "image": "https://i.ibb.co/qLwBcf4P/doctor-3.jpg",
+    "name": "Dr. Sneha Iyer",
+    "education": "BDS, MDS (Prosthodontics)",
+    "speciality": "Dentist",
+    "experience": "8 years",
+    "registrationNumber": "TN-2017-99887"
+  },
+  {
+    "id": 4,
+    "status": "Available",
+    "image": "https://i.ibb.co/JjK80Kvd/doctor4.jpg",
+    "name": "Dr. Arjun Mehta",
+    "education": "MBBS, MD (Dermatology)",
+    "speciality": "Dermatologist",
+    "experience": "7 years",
+    "registrationNumber": "KA-2018-88776"
+  },
+  {
+    "id": 5,
+    "status": "Available",
+    "image": "https://i.ibb.co/LDsXft04/doctor5.jpg",
+    "name": "Dr. Neha Sharma",
+    "education": "MBBS, DGO",
+    "speciality": "Gynecologist",
+    "experience": "9 years",
+    "registrationNumber": "RJ-2016-11223"
+  },
+  {
+    "id": 6,
+    "status": "Available",
+    "image": "https://i.ibb.co/HT9LmPQB/doctor6.jpg",
+    "name": "Dr. Faisal Rehman",
+    "education": "MBBS, MD (Pediatrics)",
+    "speciality": "Pediatrician",
+    "experience": "11 years",
+    "registrationNumber": "UP-2012-44321"
+  },
+  {
+    "id": 7,
+    "status": "Available",
+    "image": "https://i.ibb.co/CKT3t9zK/doctor7.jpg",
+    "name": "Dr. Priya Nair",
+    "education": "MBBS, DM (Neurology)",
+    "speciality": "Neurologist",
+    "experience": "13 years",
+    "registrationNumber": "KL-2010-55667"
+  },
+  {
+    "id": 8,
+    "status": "Available",
+    "image": "https://i.ibb.co/HTpywSCf/doctor8.jpg",
+    "name": "Dr. Sameer Joshi",
+    "education": "MBBS, MS (ENT)",
+    "speciality": "ENT Specialist",
+    "experience": "6 years",
+    "registrationNumber": "GJ-2019-33445"
+  },
+  {
+    "id": 9,
+    "status": "Available",
+    "image": "https://i.ibb.co/KjxHphp7/doctor9.jpg",
+    "name": "Dr. Ritu Singh",
+    "education": "MBBS, MD (Psychiatry)",
+    "speciality": "Psychiatrist",
+    "experience": "10 years",
+    "registrationNumber": "HR-2014-77889"
+  },
+  {
+    "id": 10,
+    "status": "Available",
+    "image": "https://i.ibb.co/PvQpt0yH/doctor10.jpg",
+    "name": "Dr. Vivek Agarwal",
+    "education": "MBBS, MS (General Surgery)",
+    "speciality": "General Surgeon",
+    "experience": "15 years",
+    "registrationNumber": "MP-2009-11211"
+  },
+  {
+    "id": 11,
+    "status": "Available",
+    "image": "https://i.ibb.co/hFCmMGL3/doctor11.jpg",
+    "name": "Dr. Anjali Desai",
+    "education": "MBBS, MD (Radiology)",
+    "speciality": "Radiologist",
+    "experience": "9 years",
+    "registrationNumber": "MH-2013-66554"
+  },
+  {
+    "id": 12,
+    "status": "Available",
+    "image": "https://i.ibb.co/nsvxLqHz/doctor12.jpg",
+    "name": "Dr. Karan Sethi",
+    "education": "MBBS, DM (Endocrinology)",
+    "speciality": "Endocrinologist",
+    "experience": "8 years",
+    "registrationNumber": "PB-2016-77880"
+  }
+]
