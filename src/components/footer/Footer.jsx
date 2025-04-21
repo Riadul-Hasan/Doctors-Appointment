@@ -5,7 +5,7 @@ const Footer = () => {
     <footer className="footer footer-horizontal footer-center bg-base-200 text-base-content rounded p-10">
       <div className="flex justify-center items-center gap-2">
         <img src={Logo} alt="" />
-        <a className=" text-2xl font-bold">Phudu</a>
+        <a className=" text-2xl font-bold">DocTalk</a>
       </div>
       <div className="border-b-1 w-3/4 mx-auto p-2 font-semibold border-gray-300">
         <nav className="grid   grid-flow-col gap-10">
