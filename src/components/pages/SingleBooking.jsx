@@ -14,6 +14,7 @@ const SingleBooking = ({ doctor, handleCancel }) => {
           <h3 className="font-semibold">{consultationFee}</h3>
         </div>
       </div>
+
       <button
         onClick={() => handleCancel(id)}
         className="btn  mt-6 w-full rounded-4xl text-lg font-semibold bg-white border-red-500 shadow-md shadow-red-100 text-[#FF0000] hover:bg-red-400 hover:text-white"

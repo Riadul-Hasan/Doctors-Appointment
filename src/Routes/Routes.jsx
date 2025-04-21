@@ -17,7 +17,10 @@ export const router = createBrowserRouter([
         path: "/",
         loader: () => fetch("../doctors.json"),
         hydrateFallbackElement: (
-          <span className="loading loading-bars  loading-xl"></span>
+          <div className="flex justify-center">
+            {" "}
+            <span className="loading loading-bars  loading-xl text-center"></span>
+          </div>
         ),
         Component: Home,
       },

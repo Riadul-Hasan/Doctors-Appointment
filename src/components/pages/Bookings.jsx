@@ -24,7 +24,7 @@ const Bookings = () => {
   // if (displayDoctor < 1) return;
   return (
     <>
-      <div className="text-center py-20 space-y-8">
+      <div className="default text-center py-20 space-y-8">
         <h1 className="text-5xl font-bold ">
           You Have not Booked any Appointment yet
         </h1>
