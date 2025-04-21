@@ -15,6 +15,9 @@ export const router = createBrowserRouter([
       {
         path: "/",
         loader: () => fetch("doctors.json"),
+        hydrateFallbackElement: (
+          <span className="loading loading-bars  loading-xl"></span>
+        ),
         Component: Home,
       },
       {

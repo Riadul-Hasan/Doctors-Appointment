@@ -1,27 +1,47 @@
-import React from "react";
+import { useEffect, useState } from "react";
 import Card from "./Card";
 
 const Container = ({ data }) => {
-  //   console.log(data);
+  const [displayDoctor, setDisplayDoctor] = useState([]);
+  const [showAll, setShowAll] = useState(false);
+  useEffect(() => {
+    if (showAll) {
+      setDisplayDoctor(data);
+    } else {
+      setDisplayDoctor(data.slice(0, 6));
+    }
+  }, [data, showAll]);
   return (
-    <div>
-      <div className="text-center mt-20 py-6">
-        <h1 className="text-5xl">Our Best Doctors</h1>
-        <p className="w-2/4 mx-auto py-6 text-gray-500">
-          Our platform connects you with verified, experienced doctors across
-          various specialties — all at your convenience. Whether it's a routine
-          checkup or urgent consultation, book appointments in minutes and
-          receive quality care you can trust.
-        </p>
-      </div>
+    <>
+      <div>
+        <div className="text-center mt-20 py-6">
+          <h1 className="text-5xl">Our Best Doctors</h1>
+          <p className="w-2/4 mx-auto py-6 text-gray-500">
+            Our platform connects you with verified, experienced doctors across
+            various specialties — all at your convenience. Whether it's a
+            routine checkup or urgent consultation, book appointments in minutes
+            and receive quality care you can trust.
+          </p>
+        </div>
 
-      {/* single card loop */}
-      <div className="container mx-auto grid grid-cols-3 gap-4 py-8">
-        {data.map((doctor) => (
-          <Card doctor={doctor}></Card>
-        ))}
+        {/* single card loop */}
+        <div className="container mx-auto grid grid-cols-3 gap-4 py-8">
+          {displayDoctor.map((doctor) => (
+            <Card doctor={doctor}></Card>
+          ))}
+        </div>
       </div>
-    </div>
+      {!showAll && (
+        <div className="container mx-auto pb-6 text-center ">
+          <button
+            onClick={() => setShowAll(true)}
+            className="btn btn-primary rounded-4xl px-8 text-white bg-[#176AE5] border-none shadow-none"
+          >
+            View All Doctors
+          </button>
+        </div>
+      )}
+    </>
   );
 };
 
