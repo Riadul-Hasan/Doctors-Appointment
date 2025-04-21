@@ -1,8 +1,8 @@
 import React from "react";
 import Bookings from "./Bookings";
 
-const SingleBooking = ({ doctor }) => {
-  const { name, education, consultationFee } = doctor;
+const SingleBooking = ({ doctor, handleCancel }) => {
+  const { name, education, id, consultationFee } = doctor;
   return (
     <section className="mb-10 bg-white p-8 rounded-2xl">
       <div className="flex justify-between items-center border-b  border-dashed pb-4 ">
@@ -14,7 +14,10 @@ const SingleBooking = ({ doctor }) => {
           <h3 className="font-semibold">{consultationFee}</h3>
         </div>
       </div>
-      <button className="btn  mt-6 w-full rounded-4xl text-lg font-semibold bg-white border-red-500 shadow-md shadow-red-100 text-[#FF0000] hover:bg-red-400 hover:text-white">
+      <button
+        onClick={() => handleCancel(id)}
+        className="btn  mt-6 w-full rounded-4xl text-lg font-semibold bg-white border-red-500 shadow-md shadow-red-100 text-[#FF0000] hover:bg-red-400 hover:text-white"
+      >
         Cancel Appointment
       </button>
     </section>

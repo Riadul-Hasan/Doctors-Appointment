@@ -1,6 +1,6 @@
 import React, { createContext, useEffect, useState } from "react";
 import { Link } from "react-router";
-import { getBookings } from "../../utilities/Utilities";
+import { cancelAppointment, getBookings } from "../../utilities/Utilities";
 import SingleBooking from "./SingleBooking";
 import Rechart from "../../rechart/Rechart";
 
@@ -14,6 +14,14 @@ const Bookings = () => {
     const savedInLocalStorage = getBookings();
     setDisplayDoctor(savedInLocalStorage);
   }, []);
+
+  // remove when cancel appointment
+  const handleCancel = (id) => {
+    cancelAppointment(id);
+    setDisplayDoctor(getBookings());
+  };
+
+  // if (displayDoctor < 1) return;
   return (
     <>
       <div className="text-center py-20 space-y-8">
@@ -48,7 +56,10 @@ const Bookings = () => {
         </div>
         <div>
           {displayDoctor.map((doctor) => (
-            <SingleBooking doctor={doctor}></SingleBooking>
+            <SingleBooking
+              handleCancel={handleCancel}
+              doctor={doctor}
+            ></SingleBooking>
           ))}
         </div>
       </div>

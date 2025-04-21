@@ -11,3 +11,9 @@ export const addBookings = (doctor) => {
   bookingsAll.push(doctor);
   localStorage.setItem("bookings", JSON.stringify(bookingsAll));
 };
+
+export const cancelAppointment = (id) => {
+  const allBookings = getBookings();
+  const remainingBookings = allBookings.filter((booked) => booked.id !== id);
+  localStorage.setItem("bookings", JSON.stringify(remainingBookings));
+};
