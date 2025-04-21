@@ -1,9 +1,10 @@
 import React from "react";
 import { FaRegRegistered } from "react-icons/fa";
+import { Link } from "react-router";
 
 const Card = ({ doctor }) => {
   console.log(doctor);
-  const { image, status, experience, registrationNumber, name, education } =
+  const { image, status, experience, id, registrationNumber, name, education } =
     doctor;
   return (
     <div className="card bg-base-100 p-6   shadow-sm">
@@ -34,11 +35,13 @@ const Card = ({ doctor }) => {
           {registrationNumber}
         </h4>
 
-        <div className="card-actions justify-center py-4">
-          <button className="btn btn-primary bg-white text-[#176AE5]  shadow-none border-[#176AE5] hover:bg-blue-400 font-bold text-lg hover:text-white w-6/7 rounded-2xl ">
-            View Details
-          </button>
-        </div>
+        <Link to={`/details/${id}`}>
+          <div className="card-actions justify-center py-4">
+            <button className="btn btn-primary bg-white text-[#176AE5]  shadow-none border-[#176AE5] hover:bg-blue-400 font-bold text-lg hover:text-white w-6/7 rounded-2xl ">
+              View Details
+            </button>
+          </div>
+        </Link>
       </div>
     </div>
   );

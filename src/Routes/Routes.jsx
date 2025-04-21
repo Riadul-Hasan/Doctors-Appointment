@@ -5,6 +5,7 @@ import Home from "../components/home/Home";
 import Bookings from "../components/pages/Bookings";
 import Blogs from "../components/pages/Blogs";
 import ContactUs from "../components/pages/ContactUs";
+import Details from "../components/doctor_details/Details";
 
 export const router = createBrowserRouter([
   {
@@ -14,7 +15,7 @@ export const router = createBrowserRouter([
     children: [
       {
         path: "/",
-        loader: () => fetch("doctors.json"),
+        loader: () => fetch("../doctors.json"),
         hydrateFallbackElement: (
           <span className="loading loading-bars  loading-xl"></span>
         ),
@@ -31,6 +32,11 @@ export const router = createBrowserRouter([
       {
         path: "/contact",
         Component: ContactUs,
+      },
+      {
+        path: "/details/:id",
+        loader: () => fetch("../doctors.json"),
+        Component: Details,
       },
     ],
   },
