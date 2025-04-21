@@ -1,11 +1,14 @@
-import React, { useEffect, useState } from "react";
+import React, { createContext, useEffect, useState } from "react";
 import { Link } from "react-router";
 import { getBookings } from "../../utilities/Utilities";
 import SingleBooking from "./SingleBooking";
+import Rechart from "../../rechart/Rechart";
 
+export const doctorContext = createContext("");
 const Bookings = () => {
   const [displayDoctor, setDisplayDoctor] = useState([]);
   console.log(displayDoctor);
+
   // const { name, image } = displayDoctor;
   useEffect(() => {
     const savedInLocalStorage = getBookings();
@@ -15,7 +18,7 @@ const Bookings = () => {
     <>
       <div className="text-center py-20 space-y-8">
         <h1 className="text-5xl font-bold ">
-          You Have not Booked any appointed yet
+          You Have not Booked any Appointment yet
         </h1>
         <p className="font-semibold text-gray-500">
           Our playform connects you with verified experienced doctors across
@@ -28,6 +31,12 @@ const Bookings = () => {
         </Link>
       </div>
 
+      {/* Rechart part */}
+      <div>
+        <doctorContext.Provider value={displayDoctor}>
+          <Rechart></Rechart>
+        </doctorContext.Provider>
+      </div>
       {/* appointed */}
       <div className="mb-16 container mx-auto rounded-2xl">
         <div className="text-center py-10">
@@ -37,7 +46,7 @@ const Bookings = () => {
             various specialties — all at your convenience.
           </p>
         </div>
-        <div className="bg-white p-10 rounded-xl">
+        <div>
           {displayDoctor.map((doctor) => (
             <SingleBooking doctor={doctor}></SingleBooking>
           ))}

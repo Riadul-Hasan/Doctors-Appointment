@@ -10,7 +10,7 @@
     "registrationNumber": "DL-2020-45678",
     "workingAt": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
     "availability": ["Sunday", "Tuesday", "Thursday"],
-    "consultationFee": "Taka : 273 (incl. Vat) Per consultation"
+    "consultationFee": 1000
   },
   {
     "id": 2,
@@ -23,7 +23,7 @@
     "registrationNumber": "MH-2015-23456",
     "workingAt": "Green Life Medical College, Dhaka",
     "availability": ["Monday", "Wednesday"],
-    "consultationFee": "Taka : 500 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 3,
@@ -36,7 +36,7 @@
     "registrationNumber": "TN-2017-99887",
     "workingAt": "Ibn Sina Dental Care, Dhanmondi",
     "availability": ["Friday", "Saturday"],
-    "consultationFee": "Taka : 350 (incl. Vat) Per consultation"
+    "consultationFee": 1000
   },
   {
     "id": 4,
@@ -49,7 +49,7 @@
     "registrationNumber": "KA-2018-88776",
     "workingAt": "Square Hospital, Dhaka",
     "availability": ["Tuesday", "Thursday"],
-    "consultationFee": "Taka : 450 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 5,
@@ -62,7 +62,7 @@
     "registrationNumber": "RJ-2016-11223",
     "workingAt": "United Hospital, Dhaka",
     "availability": ["Sunday", "Monday", "Wednesday"],
-    "consultationFee": "Taka : 600 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 6,
@@ -75,7 +75,7 @@
     "registrationNumber": "UP-2012-44321",
     "workingAt": "Popular Diagnostic Centre, Bogura",
     "availability": ["Monday", "Thursday"],
-    "consultationFee": "Taka : 400 (incl. Vat) Per consultation"
+    "consultationFee": 1000
   },
   {
     "id": 7,
@@ -88,7 +88,7 @@
     "registrationNumber": "KL-2010-55667",
     "workingAt": "Evercare Hospital, Dhaka",
     "availability": ["Wednesday", "Friday"],
-    "consultationFee": "Taka : 800 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 8,
@@ -101,7 +101,7 @@
     "registrationNumber": "GJ-2019-33445",
     "workingAt": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
     "availability": ["Tuesday", "Thursday", "Saturday"],
-    "consultationFee": "Taka : 320 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 9,
@@ -114,7 +114,7 @@
     "registrationNumber": "HR-2014-77889",
     "workingAt": "Bangladesh Specialized Hospital",
     "availability": ["Monday", "Friday"],
-    "consultationFee": "Taka : 550 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 10,
@@ -127,7 +127,7 @@
     "registrationNumber": "MP-2009-11211",
     "workingAt": "TMSS Medical College & Rafatullah Community Hospital, Bogura",
     "availability": ["Sunday", "Tuesday", "Friday"],
-    "consultationFee": "Taka : 700 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 11,
@@ -140,7 +140,7 @@
     "registrationNumber": "MH-2013-66554",
     "workingAt": "Labaid Diagnostic Center, Dhanmondi",
     "availability": ["Wednesday", "Thursday"],
-    "consultationFee": "Taka : 350 (incl. Vat) Per consultation"
+    "consultationFee": 500
   },
   {
     "id": 12,
@@ -153,6 +153,6 @@
     "registrationNumber": "PB-2016-77880",
     "workingAt": "Ibn Sina Hospital, Dhanmondi",
     "availability": ["Sunday", "Wednesday", "Saturday"],
-    "consultationFee": "Taka : 480 (incl. Vat) Per consultation"
+    "consultationFee": 500
   }
 ]
