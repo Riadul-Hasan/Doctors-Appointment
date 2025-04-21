@@ -1,6 +1,16 @@
-import React from "react";
+import React, { useEffect, useState } from "react";
+import { Link } from "react-router";
+import { getBookings } from "../../utilities/Utilities";
+import SingleBooking from "./SingleBooking";
 
 const Bookings = () => {
+  const [displayDoctor, setDisplayDoctor] = useState([]);
+  console.log(displayDoctor);
+  // const { name, image } = displayDoctor;
+  useEffect(() => {
+    const savedInLocalStorage = getBookings();
+    setDisplayDoctor(savedInLocalStorage);
+  }, []);
   return (
     <>
       <div className="text-center py-20 space-y-8">
@@ -11,9 +21,27 @@ const Bookings = () => {
           Our playform connects you with verified experienced doctors across
           various specialities - all at your convenience.
         </p>
-        <button className="btn btn-primary text-white rounded-4xl px-6 bg-blue-500 hover:bg-amber-500 hover:text-black  border-none">
-          Book an Appointment
-        </button>
+        <Link to="/">
+          <button className="btn btn-primary text-white rounded-4xl px-6 bg-blue-500 hover:bg-amber-500 hover:text-black  border-none">
+            Book an Appointment
+          </button>
+        </Link>
+      </div>
+
+      {/* appointed */}
+      <div className="mb-16 container mx-auto rounded-2xl">
+        <div className="text-center py-10">
+          <h2 className="text-4xl font-bold">My Today Appointments</h2>
+          <p className="py-4 text-gray-600 font-semibold">
+            Our platform connects you with verified, experienced doctors across
+            various specialties — all at your convenience.
+          </p>
+        </div>
+        <div className="bg-white p-10 rounded-xl">
+          {displayDoctor.map((doctor) => (
+            <SingleBooking doctor={doctor}></SingleBooking>
+          ))}
+        </div>
       </div>
     </>
   );

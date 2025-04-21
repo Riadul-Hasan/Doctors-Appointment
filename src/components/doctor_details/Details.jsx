@@ -1,13 +1,14 @@
 import React from "react";
-import { useLoaderData, useParams } from "react-router";
+import { Link, useLoaderData, useParams } from "react-router";
 import { FaRegRegistered } from "react-icons/fa";
 import { BsFillExclamationCircleFill } from "react-icons/bs";
+import { addBookings } from "../../utilities/Utilities";
 
 const Details = () => {
   const data = useLoaderData();
   const { id } = useParams();
   const doctor = data.find((doc) => doc.id === parseInt(id));
-  console.log(doctor);
+  //   console.log(doctor);
   const {
     image,
     name,
@@ -21,6 +22,9 @@ const Details = () => {
 
   //   const sli = consultationFee.slice(11, 23);
   //   console.log(sli);
+  const handleBookings = () => {
+    addBookings(doctor);
+  };
   return (
     <>
       <section className="py-16">
@@ -92,9 +96,14 @@ const Details = () => {
             for today only. We appreciate your understanding and cooperation.
           </p>
         </div>
-        <button className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2">
-          Book Appointment Now
-        </button>
+        <Link to="/bookings">
+          <button
+            onClick={handleBookings}
+            className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2"
+          >
+            Book Appointment Now
+          </button>
+        </Link>
       </div>
     </>
   );
