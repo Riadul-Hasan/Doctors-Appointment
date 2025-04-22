@@ -24,45 +24,50 @@ const Bookings = () => {
   // if (displayDoctor < 1) return;
   return (
     <>
-      <div className="default text-center py-20 space-y-8">
-        <h1 className="text-5xl font-bold ">
-          You Have not Booked any Appointment yet
-        </h1>
-        <p className="font-semibold text-gray-500">
-          Our playform connects you with verified experienced doctors across
-          various specialities - all at your convenience.
-        </p>
-        <Link to="/">
-          <button className="btn btn-primary text-white rounded-4xl px-6 bg-blue-500 hover:bg-amber-500 hover:text-black  border-none">
-            Book an Appointment
-          </button>
-        </Link>
-      </div>
-
-      {/* Rechart part */}
-      <div>
-        <doctorContext.Provider value={displayDoctor}>
-          <Rechart></Rechart>
-        </doctorContext.Provider>
-      </div>
-      {/* appointed */}
-      <div className="mb-16 container mx-auto rounded-2xl">
-        <div className="text-center py-10">
-          <h2 className="text-4xl font-bold">My Today Appointments</h2>
-          <p className="py-4 text-gray-600 font-semibold">
-            Our platform connects you with verified, experienced doctors across
-            various specialties — all at your convenience.
+      {displayDoctor.length === 0 ? (
+        <div className="default text-center py-16 space-y-8">
+          <h1 className="text-5xl font-bold ">
+            You Have not Booked any Appointment yet
+          </h1>
+          <p className="font-semibold text-gray-500">
+            Our playform connects you with verified experienced doctors across
+            various specialities - all at your convenience.
           </p>
+          <Link to="/">
+            <button className="btn btn-primary text-white rounded-4xl px-6 bg-blue-500 hover:bg-amber-500 hover:text-black  border-none">
+              Book an Appointment
+            </button>
+          </Link>
         </div>
-        <div>
-          {displayDoctor.map((doctor) => (
-            <SingleBooking
-              handleCancel={handleCancel}
-              doctor={doctor}
-            ></SingleBooking>
-          ))}
-        </div>
-      </div>
+      ) : (
+        <>
+          {" "}
+          {/* Rechart part */}
+          <div>
+            <doctorContext.Provider value={displayDoctor}>
+              <Rechart></Rechart>
+            </doctorContext.Provider>
+          </div>
+          {/* appointed */}
+          <div className="mb-16 container mx-auto rounded-2xl">
+            <div className="text-center py-10">
+              <h2 className="text-4xl font-bold">My Today Appointments</h2>
+              <p className="py-4 text-gray-600 font-semibold">
+                Our platform connects you with verified, experienced doctors
+                across various specialties — all at your convenience.
+              </p>
+            </div>
+            <div>
+              {displayDoctor.map((doctor) => (
+                <SingleBooking
+                  handleCancel={handleCancel}
+                  doctor={doctor}
+                ></SingleBooking>
+              ))}
+            </div>
+          </div>
+        </>
+      )}
     </>
   );
 };

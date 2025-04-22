@@ -28,7 +28,7 @@ const Details = () => {
 
   const showToast = (nameNow) => {
     console.log("toastfy", nameNow);
-    toast(`Appointment for ${nameNow} has been taken successfully...`);
+    toast.success(`Appointment for ${nameNow} has been taken successfully...`);
   };
   return (
     <>
@@ -75,7 +75,10 @@ const Details = () => {
 
               <h5 className="font-semibold">
                 Consultation Fee:{" "}
-                <span className="text-[#176AE5]">{consultationFee}</span>
+                <span className="text-[#176AE5]">
+                  {consultationFee}{" "}
+                  <span className="opacity-60 text-black">(incl. VAT)</span>
+                </span>
               </h5>
             </div>
           </div>
@@ -113,7 +116,7 @@ const Details = () => {
                 handleBookings();
                 showToast(name);
               } else {
-                toast(`Appointment already taken for ${name}`);
+                toast.info(`Appointment already taken for ${name}`);
               }
             }}
             className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2"

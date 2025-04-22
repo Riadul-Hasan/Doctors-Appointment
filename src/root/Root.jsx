@@ -9,7 +9,8 @@ const Root = () => {
     <>
       <Navbar></Navbar>
       <ToastContainer />
-      <div className="min-h-[calc(100vh-300px)]">
+
+      <div className="min-h-[calc(100vh-330px)]">
         <Outlet></Outlet>
       </div>
       <Footer></Footer>
