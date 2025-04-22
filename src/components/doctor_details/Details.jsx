@@ -11,6 +11,7 @@ const Details = () => {
   const { id } = useParams();
   const doctor = data.find((doc) => doc.id === parseInt(id));
   //   console.log(doctor);
+  // const newId = parseInt(id);
   const {
     image,
     name,
@@ -116,7 +117,7 @@ const Details = () => {
                 handleBookings();
                 showToast(name);
               } else {
-                toast.info(`Appointment already taken for ${name}`);
+                toast.error(`Appointment already taken for ${name}`);
               }
             }}
             className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2"
