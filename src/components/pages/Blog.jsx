@@ -1,4 +1,5 @@
 import React from "react";
+import { FaCalendarAlt } from "react-icons/fa";
 
 const Blog = ({ blog }) => {
   console.log(blog);
@@ -14,7 +15,10 @@ const Blog = ({ blog }) => {
           <p className="font-semibold text-blue-500">Answer: </p>
           <p className="font-semibold opacity-80">{answer}</p>
         </div>
-        <p className="font-semibold opacity-60">{addedTime}</p>
+        <p className="font-semibold opacity-60 flex items-center gap-2">
+          <FaCalendarAlt />
+          Added: {addedTime}
+        </p>
       </div>
     </div>
   );

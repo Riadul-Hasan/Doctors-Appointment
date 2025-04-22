@@ -30,6 +30,12 @@ export const router = createBrowserRouter([
       },
       {
         path: "/blogs",
+        hydrateFallbackElement: (
+          <div className="flex justify-center">
+            {" "}
+            <span className="loading loading-bars  loading-xl text-center"></span>
+          </div>
+        ),
         loader: () => fetch("../blogsQuestions.json"),
         Component: Blogs,
       },
@@ -39,6 +45,12 @@ export const router = createBrowserRouter([
       },
       {
         path: "/details/:id",
+        hydrateFallbackElement: (
+          <div className="flex justify-center">
+            {" "}
+            <span className="loading loading-bars  loading-xl text-center"></span>
+          </div>
+        ),
         loader: () => fetch("../doctors.json"),
         Component: Details,
       },

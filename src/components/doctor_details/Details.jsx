@@ -1,5 +1,5 @@
 import React from "react";
-import { Link, useLoaderData, useParams } from "react-router";
+import { Link, useLoaderData, useNavigate, useParams } from "react-router";
 import { FaRegRegistered } from "react-icons/fa";
 import { BsFillExclamationCircleFill } from "react-icons/bs";
 import { addBookings, getBookings } from "../../utilities/Utilities";
@@ -7,11 +7,13 @@ import { ToastContainer, toast } from "react-toastify";
 import "react-toastify/dist/ReactToastify.css";
 
 const Details = () => {
+  const navigate = useNavigate();
   const data = useLoaderData();
   const { id } = useParams();
   const doctor = data.find((doc) => doc.id === parseInt(id));
   //   console.log(doctor);
   // const newId = parseInt(id);
+
   const {
     image,
     name,
@@ -33,7 +35,7 @@ const Details = () => {
   };
   return (
     <>
-      <section className="py-16">
+      <section className="py-16 ">
         <div className="bg-white container p-20 mx-auto rounded-xl text-center ">
           <h1 className="text-5xl  font-bold ">Doctor's Profile Details</h1>
           <p className="p-4 text-gray-500 font-semibold">
@@ -106,25 +108,26 @@ const Details = () => {
           </p>
         </div>
 
-        <Link to="/bookings">
-          <button
-            onClick={() => {
-              const alreadyExists = getBookings();
-              const exist = alreadyExists.find(
-                (booking) => booking.id === doctor.id
-              );
-              if (!exist) {
-                handleBookings();
-                showToast(name);
-              } else {
-                toast.error(`Appointment already taken for ${name}`);
-              }
-            }}
-            className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2"
-          >
-            Book Appointment Now
-          </button>
-        </Link>
+        {/* <Link to="/bookings"> */}
+        <button
+          onClick={() => {
+            const alreadyExists = getBookings();
+            const exist = alreadyExists.find(
+              (booking) => booking.id === doctor.id
+            );
+            if (!exist) {
+              handleBookings();
+              showToast(name);
+              navigate("/bookings");
+            } else {
+              toast.error(`Appointment already taken for ${name}`);
+            }
+          }}
+          className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2"
+        >
+          Book Appointment Now
+        </button>
+        {/* </Link> */}
       </div>
     </>
   );

@@ -1,6 +1,5 @@
 import React from "react";
 import Navbar from "../home/navbar/Navbar";
-import Footer from "../footer/Footer";
 import { Link } from "react-router";
 import { FaRegRegistered } from "react-icons/fa";
 
@@ -8,7 +7,7 @@ const ErrorPage = () => {
   const path = window.location.pathname;
   const regNo = path.split("/").pop();
   return (
-    <div className="">
+    <div className="min-h-screen">
       <Navbar></Navbar>
 
       <div className="py-16 min-h-[calc(100vh-320px)]">
@@ -28,7 +27,6 @@ const ErrorPage = () => {
           </Link>
         </div>
       </div>
-      <Footer></Footer>
     </div>
   );
 };
