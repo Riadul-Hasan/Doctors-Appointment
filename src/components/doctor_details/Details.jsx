@@ -30,7 +30,6 @@ const Details = () => {
   };
 
   const showToast = (nameNow) => {
-    console.log("toastfy", nameNow);
     toast.success(`Appointment for ${nameNow} has been taken successfully...`);
   };
   return (
@@ -68,8 +67,11 @@ const Details = () => {
               <div className="flex gap-6 py-4">
                 <p className="font-semibold">Availability: </p>
                 <div className="flex gap-2">
-                  {availability.map((available) => (
-                    <p className="px-2 rounded-2xl bg-[#FFF6E6] border text-amber-500 font-semibold border-amber-400">
+                  {availability.map((available, index) => (
+                    <p
+                      key={index}
+                      className="px-2 rounded-2xl bg-[#FFF6E6] border text-amber-500 font-semibold border-amber-400"
+                    >
                       {available}
                     </p>
                   ))}

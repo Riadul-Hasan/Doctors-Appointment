@@ -3,7 +3,7 @@ import Blog from "./Blog";
 
 const Blogs = () => {
   const blogs = useLoaderData();
-  // console.log(blogs);
+
   return (
     <div className="container mx-auto  mt-10 rounded-xl">
       <div className="text-center space-y-2 py-8">
@@ -14,7 +14,7 @@ const Blogs = () => {
       </div>
       <div>
         {blogs.map((blog) => (
-          <Blog blog={blog}></Blog>
+          <Blog key={blog.id} blog={blog}></Blog>
         ))}
       </div>
     </div>

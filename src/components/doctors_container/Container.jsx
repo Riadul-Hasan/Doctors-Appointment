@@ -27,7 +27,7 @@ const Container = ({ data }) => {
         {/* single card loop */}
         <div className="container mx-auto grid grid-cols-3 gap-4 py-8">
           {displayDoctor.map((doctor) => (
-            <Card doctor={doctor}></Card>
+            <Card key={doctor.id} doctor={doctor}></Card>
           ))}
         </div>
       </div>

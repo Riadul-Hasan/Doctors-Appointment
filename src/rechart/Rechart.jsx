@@ -22,7 +22,6 @@ const TriangleBar = (props) => {
 
 const Rechart = () => {
   const newData = useContext(doctorContext);
-  console.log(newData);
 
   return (
     <div className="container mx-auto py-8">

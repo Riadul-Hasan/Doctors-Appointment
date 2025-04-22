@@ -2,7 +2,6 @@ import React from "react";
 import { FaCalendarAlt } from "react-icons/fa";
 
 const Blog = ({ blog }) => {
-  console.log(blog);
   const { question, answer, addedTime } = blog;
   return (
     <div className="card bg-white mb-6 ">

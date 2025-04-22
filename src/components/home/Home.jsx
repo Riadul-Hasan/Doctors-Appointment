@@ -6,7 +6,7 @@ import ShowCount from "../../count_section/ShowCount";
 
 const Home = () => {
   const data = useLoaderData();
-  // console.log(data);
+
   return (
     <div>
       <Hero></Hero>

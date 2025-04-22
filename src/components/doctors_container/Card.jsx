@@ -3,7 +3,6 @@ import { FaRegRegistered } from "react-icons/fa";
 import { Link } from "react-router";
 
 const Card = ({ doctor }) => {
-  console.log(doctor);
   const { image, status, experience, id, registrationNumber, name, education } =
     doctor;
   return (

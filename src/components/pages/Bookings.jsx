@@ -7,7 +7,6 @@ import Rechart from "../../rechart/Rechart";
 export const doctorContext = createContext("");
 const Bookings = () => {
   const [displayDoctor, setDisplayDoctor] = useState([]);
-  console.log(displayDoctor);
 
   // const { name, image } = displayDoctor;
   useEffect(() => {
@@ -60,6 +59,7 @@ const Bookings = () => {
             <div>
               {displayDoctor.map((doctor) => (
                 <SingleBooking
+                  key={doctor.id}
                   handleCancel={handleCancel}
                   doctor={doctor}
                 ></SingleBooking>

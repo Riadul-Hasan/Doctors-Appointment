@@ -13,7 +13,7 @@ const Footer = () => {
         <a className=" text-2xl font-bold">DocTalk</a>
       </div>
       <div className="border-b-1 w-3/4 mx-auto p-2 font-semibold border-gray-300">
-        <nav className="grid   grid-flow-col gap-10">
+        <nav className="grid  grid-flow-col gap-10 items-center">
           <NavLink
             className={({ isActive }) => (isActive ? "border-b-2 p-1" : "")}
             to="/"

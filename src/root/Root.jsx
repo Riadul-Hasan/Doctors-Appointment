@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import React from "react";
 import Navbar from "../components/home/navbar/Navbar";
 import { Outlet, ScrollRestoration, useNavigation } from "react-router";
 import Footer from "../components/footer/Footer";
