@@ -11,7 +11,9 @@ const SingleBooking = ({ doctor, handleCancel }) => {
           <p className="py-2 text-gray-600 font-semibold">{education}</p>
         </div>
         <div>
-          <h3 className="font-semibold">{consultationFee}</h3>
+          <h3 className="font-semibold text-[#176AE5]">
+            {consultationFee} including vat
+          </h3>
         </div>
       </div>
 

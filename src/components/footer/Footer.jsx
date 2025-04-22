@@ -9,10 +9,10 @@ const Footer = () => {
       </div>
       <div className="border-b-1 w-3/4 mx-auto p-2 font-semibold border-gray-300">
         <nav className="grid   grid-flow-col gap-10">
-          <a className="link link-hover">About us</a>
-          <a className="link link-hover">Contact</a>
-          <a className="link link-hover">Jobs</a>
-          <a className="link link-hover">Press kit</a>
+          <a className="link link-hover">Home</a>
+          <a className="link link-hover">My Bookings</a>
+          <a className="link link-hover">Blogs</a>
+          <a className="link link-hover">Contact Us</a>
         </nav>
       </div>
 

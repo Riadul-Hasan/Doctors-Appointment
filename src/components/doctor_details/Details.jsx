@@ -2,7 +2,9 @@ import React from "react";
 import { Link, useLoaderData, useParams } from "react-router";
 import { FaRegRegistered } from "react-icons/fa";
 import { BsFillExclamationCircleFill } from "react-icons/bs";
-import { addBookings } from "../../utilities/Utilities";
+import { addBookings, getBookings } from "../../utilities/Utilities";
+import { ToastContainer, toast } from "react-toastify";
+import "react-toastify/dist/ReactToastify.css";
 
 const Details = () => {
   const data = useLoaderData();
@@ -20,10 +22,13 @@ const Details = () => {
     status,
   } = doctor;
 
-  //   const sli = consultationFee.slice(11, 23);
-  //   console.log(sli);
   const handleBookings = () => {
     addBookings(doctor);
+  };
+
+  const showToast = (nameNow) => {
+    console.log("toastfy", nameNow);
+    toast(`Appointment for ${nameNow} has been taken successfully...`);
   };
   return (
     <>
@@ -96,9 +101,21 @@ const Details = () => {
             for today only. We appreciate your understanding and cooperation.
           </p>
         </div>
+
         <Link to="/bookings">
           <button
-            onClick={handleBookings}
+            onClick={() => {
+              const alreadyExists = getBookings();
+              const exist = alreadyExists.find(
+                (booking) => booking.id === doctor.id
+              );
+              if (!exist) {
+                handleBookings();
+                showToast(name);
+              } else {
+                toast(`Appointment already taken for ${name}`);
+              }
+            }}
             className="btn bg-[#176AE5] w-full rounded-4xl text-white mt-2"
           >
             Book Appointment Now
