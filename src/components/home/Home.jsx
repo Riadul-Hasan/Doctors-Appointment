@@ -16,8 +16,8 @@ const Home = () => {
           We Provide Best Medical Services
         </h2>
         <p>
-          Our platform connects you with verified, experienced doctors across
-          various specialties — all at your convenience.{" "}
+          Access high-quality healthcare with ease. From expert consultations to
+          personalized treatment plans{" "}
         </p>
       </div>
       <div className="container mx-auto ">

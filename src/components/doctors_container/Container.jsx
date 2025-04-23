@@ -17,10 +17,9 @@ const Container = ({ data }) => {
         <div className="text-center mt-20 py-6">
           <h1 className="text-5xl">Our Best Doctors</h1>
           <p className="w-5/6 lg:w-2/4 mx-auto py-6 text-gray-500">
-            Our platform connects you with verified, experienced doctors across
-            various specialties — all at your convenience. Whether it's a
-            routine checkup or urgent consultation, book appointments in minutes
-            and receive quality care you can trust.
+            We’ve handpicked top-rated, compassionate doctors committed to your
+            health. From general practitioners to specialized experts, find the
+            right care for your needs — all accessible with just a few clicks.
           </p>
         </div>
 

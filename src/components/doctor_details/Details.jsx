@@ -39,7 +39,7 @@ const Details = () => {
           <h1 className="text-4xl lg:text-5xl  font-bold ">
             Doctor's Profile Details
           </h1>
-          <p className="lg:p-4 py-2 lg:py-0 text-gray-500 font-semibold">
+          <p className="lg:p-4 py-2 lg:mt-4 lg:py-0 text-gray-500 font-semibold">
             Explore detailed information about the doctor’s education,
             specializations, years of experience, and consultation schedule.
             Whether you are seeking expert medical advice or a second opinion,
