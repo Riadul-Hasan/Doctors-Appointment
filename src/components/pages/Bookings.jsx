@@ -56,7 +56,7 @@ const Bookings = () => {
                 across various specialties — all at your convenience.
               </p>
             </div>
-            <div>
+            <div className="p-2 lg:p-0">
               {displayDoctor.map((doctor) => (
                 <SingleBooking
                   key={doctor.id}

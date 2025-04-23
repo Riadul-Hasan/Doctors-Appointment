@@ -10,7 +10,7 @@ const ErrorPage = () => {
     <div className="min-h-screen">
       <Navbar></Navbar>
 
-      <div className="py-16 min-h-[calc(100vh-320px)]">
+      <div className="py-16 min-h-[calc(100vh-320px)] p-4 lg:p-0 lg:mt-8">
         <div className="container mx-auto bg-white p-24 rounded-2xl  space-y-4 text-center">
           <h2 className="text-4xl font-bold">No Doctor Found!!</h2>
           <p className="font-semibold opacity-60">

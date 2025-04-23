@@ -6,7 +6,7 @@ import Staffs from "../assets/success-staffs.png";
 import CountUp from "react-countup";
 const ShowCount = () => {
   return (
-    <div className="grid grid-cols-4 gap-6 pb-16">
+    <div className="grid grid-cols-2 p-4 lg:p-0 lg:mt-12 lg:mb-16 lg:grid-cols-4 gap-6 pb-16">
       <div className="card bg-white px-8">
         <div className="card-body">
           <img className="w-20" src={Success} alt="" />

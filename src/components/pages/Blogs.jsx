@@ -5,7 +5,7 @@ const Blogs = () => {
   const blogs = useLoaderData();
 
   return (
-    <div className="container mx-auto  mt-10 rounded-xl">
+    <div className="container mx-auto  lg:mt-10 rounded-xl p-4 lg:p-0">
       <div className="text-center space-y-2 py-8">
         <h2 className="text-4xl font-bold">Blogs</h2>
         <p className="opacity-60 font-semibold">

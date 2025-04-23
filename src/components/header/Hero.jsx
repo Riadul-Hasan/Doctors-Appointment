@@ -4,11 +4,11 @@ import Doctor from "../../assets/doctor_group.jpg";
 const Hero = () => {
   return (
     <div>
-      <div className="text-center bg-[#EFEFEF] w-9/10 border-2 border-white rounded-2xl  mx-auto p-10 mt-16">
-        <h1 className="text-5xl font-bold">
+      <div className="text-center bg-[#EFEFEF] w-9/10 border-2 border-white rounded-2xl  mx-auto p-2 lg:p-10 mt-16">
+        <h1 className="text-2xl lg:text-5xl font-bold">
           Dependable Care, Backed by Trusted <br /> Professionals.
         </h1>
-        <p className="w-3/4 mx-auto py-8 text-[#0F0F0F]">
+        <p className="w-full lg:w-3/4 mx-auto py-8 text-[#0F0F0F]">
           Our platform connects you with verified, experienced doctors across
           various specialties — all at your convenience. Whether it's a routine
           checkup or urgent consultation, book appointments in minutes and
@@ -24,9 +24,9 @@ const Hero = () => {
             Search
           </button>
         </div>
-        <div className="py-10 flex justify-center gap-6">
+        <div className="py-10 flex flex-col lg:flex-row justify-center gap-6">
           <img src={Banner} alt="" />
-          <img className="w-[30%] rounded-2xl" src={Doctor} alt="" />
+          <img className="lg:w-[30%] rounded-2xl" src={Doctor} alt="" />
         </div>
       </div>
     </div>

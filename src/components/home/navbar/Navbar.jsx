@@ -29,20 +29,51 @@ const Navbar = () => {
               className="menu menu-sm dropdown-content bg-base-100 rounded-box z-1 mt-3 w-52 p-2 shadow"
             >
               <li>
-                <a>Item 1</a>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "border-b-2 p-1" : ""
+                  }
+                  to="/"
+                >
+                  Home
+                </NavLink>
               </li>
 
               <li>
-                <a>Item 2</a>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "border-b-2 p-1" : ""
+                  }
+                  to="/bookings"
+                >
+                  Bookings
+                </NavLink>
               </li>
               <li>
-                <a>Item 3</a>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "border-b-2 p-1" : ""
+                  }
+                  to="/blogs"
+                >
+                  Blogs
+                </NavLink>
+              </li>
+              <li>
+                <NavLink
+                  className={({ isActive }) =>
+                    isActive ? "border-b-2 p-1" : ""
+                  }
+                  to="/contact"
+                >
+                  Contact
+                </NavLink>
               </li>
             </ul>
           </div>
           <div className="flex justify-center items-center gap-2">
-            <img src={Logo} alt="" />
-            <a className=" text-2xl font-bold">DocTalk</a>
+            <img className="w-6 lg:w-auto" src={Logo} alt="" />
+            <a className="text-xl lg:text-2xl font-bold">DocTalk</a>
           </div>
         </div>
         <div className="navbar-center hidden lg:flex font-semibold">
@@ -81,7 +112,7 @@ const Navbar = () => {
             </li>
           </ul>
         </div>
-        <div className="navbar-end">
+        <div className="navbar-end ">
           <button className="btn btn-primary text-white bg-[#176AE5] border-none rounded-4xl">
             Emergency
           </button>

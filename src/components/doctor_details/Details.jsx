@@ -34,10 +34,12 @@ const Details = () => {
   };
   return (
     <>
-      <section className="py-16 ">
-        <div className="bg-white container p-20 mx-auto rounded-xl text-center ">
-          <h1 className="text-5xl  font-bold ">Doctor's Profile Details</h1>
-          <p className="p-4 text-gray-500 font-semibold">
+      <section className="py-16 px-4 lg:px-0">
+        <div className="bg-white container p-6 lg:p-20 mx-auto rounded-xl text-center ">
+          <h1 className="text-4xl lg:text-5xl  font-bold ">
+            Doctor's Profile Details
+          </h1>
+          <p className="lg:p-4 py-2 lg:py-0 text-gray-500 font-semibold">
             Explore detailed information about the doctor’s education,
             specializations, years of experience, and consultation schedule.
             Whether you are seeking expert medical advice or a second opinion,
@@ -47,10 +49,13 @@ const Details = () => {
         </div>
 
         {/* details */}
-        <div className="p-8  bg-white mt-16 container mx-auto rounded-xl ">
+        <div className="p-4 lg:p-8  bg-white mt-16 container mx-auto rounded-xl ">
           <div className="flex flex-col lg:flex-row">
-            <img src={image} className="w-2/5 h-2/5 rounded-lg " />
-            <div className="w-full px-10">
+            <img
+              src={image}
+              className="py-2 lg:py-0 w-10/11 mx-auto lg:mx-0 lg:w-2/5 h-2/5 rounded-lg "
+            />
+            <div className="w-full p-4 lg:px-10">
               <h1 className="text-2xl font-bold">{name}</h1>
               <p className="py-4 font-semibold opacity-70">{education}</p>
               <p className="pb-6 border-b border-gray-400 border-dashed text-gray-500 font-semibold">
@@ -64,9 +69,9 @@ const Details = () => {
                 {registrationNumber}
               </p>
 
-              <div className="flex gap-6 py-4">
+              <div className="lg:flex  gap-6 py-4">
                 <p className="font-semibold">Availability: </p>
-                <div className="flex gap-2">
+                <div className="flex mt-2 lg:mt-0  gap-2">
                   {availability.map((available, index) => (
                     <p
                       key={index}
@@ -91,7 +96,7 @@ const Details = () => {
       </section>
 
       {/* Appointment */}
-      <div className="container mx-auto bg-white mb-16 p-10 rounded-xl ">
+      <div className="container mx-auto bg-white mb-16 p-6 lg:p-10 rounded-xl">
         <h2 className="text-3xl font-bold pb-4 border-b border-dashed border-gray-400 text-center">
           Book an Appointment
         </h2>
@@ -102,7 +107,7 @@ const Details = () => {
           </p>
         </div>
 
-        <div className="flex items-center w-3/4 gap-2 py-1 px-3 mt-4 mb-4 text-whi bg-[#FFF6E6] text-[#FFA000] rounded-xl">
+        <div className="flex items-center lg:w-3/4 gap-2 py-1 px-3 mt-4 mb-4 text-whi bg-[#FFF6E6] text-[#FFA000] rounded-xl">
           <BsFillExclamationCircleFill />
           <p>
             Due to high patient volume, we are currently accepting appointments
